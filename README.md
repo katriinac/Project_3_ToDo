@@ -74,11 +74,14 @@ I haven't come across any issues so far, but I believe that it's possible that t
 Reflect on your work and learning process.
 
 - What did I succeed in?
+    - I succeeded in improving the Project 1 application to use external libraries and I managed to fix the previous issues with filtering. 
 - What was challenging?
+    - Learning how to implement tailwind to my code, because I feel like there was a lot of options on customising, and I coun't find the right ones for my project.
 - What would I improve if I had more time?
-- What did I learn about HTML, CSS, JavaScript and DOM scripting?
-- What remained unclear or what would I like to learn more about?
-- My self-assessed project grade: **xx/10 points**
+    - I would change the overall look of my application. Change the fonts and color scheme. 
+- What did I learn about external libraries?
+    - Theres a lot of different libraries that you can use to add features to your application. For example using Animate.css you can add animations to your project and it's quite simple.
+- My self-assessed project grade: **8/10 points**
 
 ## Sources and acknowledgements
 
