@@ -85,7 +85,7 @@ Reflect on your work and learning process.
 
 ## Sources and acknowledgements
 
-- [Get started with Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite) Installation guide and layout guide.
+- [Get started with Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite) Installation guide and the other guides (layout, interactivity and more).
 
 - [Vanta.js Fog](https://www.vantajs.com/?effect=fog) I used the guide on the site to apply the fog background to my application. I selected the fitting colours using the colour picker on the site, which then provided the code to put into script.js.
 
@@ -94,7 +94,7 @@ Reflect on your work and learning process.
 - AI tool used: ChatGPT-5
   - I used it for styling my webpage with the TailWindCSS. I asked the right ways of making the classes for buttons and inputs (Such as the delete button, how do I make it look nice with the x in the middle without using a picture like I previously did.). I tried to match them with my previous css style. This way I learned how to implement the classes and make them look nice.
   - I also used it for configuring the vite.config file to work on github pages.
-  - I asked how do I make the vanta background to resize with the body and it provided the very end of my code resizeObserver function. 
+  - I asked how do I make the vanta background to resize with the body and it provided the very end of my code resizeObserver function. It also guided me to add !important in the css.
 
 ## License
 
