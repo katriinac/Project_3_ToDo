@@ -25,7 +25,7 @@ For this 2.0 version I have added new styles using TailwindCSS, added a backgrou
 
 - **Published application:** [Link to Github Pages](https://katriinac.github.io/Project_3_ToDo/)
 - **GitHub repository:** [Link to Github](https://github.com/katriinac/Project_3_ToDo)
-- **Project video presentation:** [Link to the video](https://example.com/)
+- **Project video presentation:** [Link to the video](https://www.youtube.com/watch?v=uZvdK0tg44k)
 
 ## About the application
 
@@ -89,7 +89,7 @@ Reflect on your work and learning process.
 
 - [Vanta.js Fog](https://www.vantajs.com/?effect=fog) I used the guide on the site to apply the fog background to my application. I selected the fitting colours using the colour picker on the site, which then provided the code to put into script.js.
 
-- [Animate.css] (https://animate.style/) I used this to look up effects for my application.
+- [Animate.css](https://animate.style/) I used this to look up effects for my application.
 
 - AI tool used: ChatGPT-5
   - I used it for styling my webpage with the TailWindCSS. I asked the right ways of making the classes for buttons and inputs (Such as the delete button, how do I make it look nice with the x in the middle without using a picture like I previously did.). I tried to match them with my previous css style. This way I learned how to implement the classes and make them look nice.
