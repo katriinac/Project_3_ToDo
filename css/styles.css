@@ -12,6 +12,7 @@ input[type="checkbox"] {
     vertical-align: middle;
     box-shadow: 2px 2px rgb(241, 169, 241);
     margin-right: 50px;
+    justify-content: center;
 }
 input[type="checkbox"]:checked{
     background-color: #b9a2de;
